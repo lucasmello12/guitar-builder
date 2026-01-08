@@ -1,6 +1,6 @@
 🎸 Partscaster Guitar Builder
 
-![Partscaster Guitar Builder Preview](assets/preview.gif)
+![Partscaster Guitar Builder Preview](src/assets/preview.gif)
 
 
 An interactive front-end application that allows users to visually customize an electric guitar in real time by selecting body colors, neck types, hardware, pickups, and finishes.
